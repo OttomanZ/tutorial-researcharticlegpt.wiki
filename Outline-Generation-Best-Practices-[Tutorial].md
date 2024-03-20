@@ -90,4 +90,3 @@ To Fix the Following Example We can Go Ahead and Remove the `## Board Diversity 
 ![image](https://github.com/OttomanZ/tutorial-researcharticlegpt/assets/79105382/3e6e8b8a-3c89-400a-86ea-b0a73fdbafdd)
 
 
-## If You Have Any Question Feel Free to Ask
